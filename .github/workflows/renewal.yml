@@ -4,7 +4,7 @@ on:
     # 到期日调度：cron 指向脚本算出的下次续约日期，只在到期日运行。
     # 运行成功后自动把 cron 改成下一个续约日期；失败则临时切到每日重试，
     # 成功后再切回下次续约日期。当前为 2026-12-30。
-    - cron: 0 0 30 12 *
+    - cron: 0 0 30 1 *
   workflow_dispatch:
 permissions:
   contents: read
